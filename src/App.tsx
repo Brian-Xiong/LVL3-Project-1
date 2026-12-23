@@ -1,6 +1,3 @@
-
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import dalmations from './assets/101_Dalmations.png'
 import aladdin from './assets/Aladdin.png'
 import alice from './assets/Alice.png'
@@ -30,8 +27,6 @@ function App() {
     <>
       <HeroSection/>
       <div className="ticks"></div>
-
-
 
       <section>
         <h2>Trending Now</h2>
@@ -117,7 +112,7 @@ function App() {
 
       <h1>Frequently Asked Questions</h1>
 
-      <section>
+      <section >
         <Body3
           header="What is Netflix?"
           description="Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices."
@@ -149,91 +144,19 @@ function App() {
         />
       </section>
 
+      <footer>
+        <h1>Ready to watch? Enter your email to create or restart your membership.</h1>
+        <input placeholder="Enter email"></input>
+        <button>Get Started</button>
 
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+        <p>For questions, call (555) 555-5555</p>
+        <button>FAQ</button>
+        <button>Media Center</button>
+        <button>Redeem Gift Cards</button>
+        <button>Privacy</button>
+        <button>Speed Test</button>
+        <button>Ad Choices</button>
+      </footer>
     </>
   )
 }

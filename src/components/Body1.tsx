@@ -10,7 +10,7 @@ export const Body1 = (props: Body1type) => {
     return (
         <div>
             <img src={ props.image } />
-            <p>{props.number}</p>
+            <h1>{props.number}</h1>
         </div>
     )
 }

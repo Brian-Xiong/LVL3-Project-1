@@ -3,6 +3,14 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import dalmations from './assets/101_Dalmations.png'
 import aladdin from './assets/Aladdin.png'
+import alice from './assets/Alice.png'
+import bambi from './assets/Bambi.png'
+import beautyAndBeast from './assets/BeautyAndTheBeast.png'
+import cinderella from './assets/Cinderella.png'
+import fantasia from './assets/Fantasia.png'
+import findingNemo from './assets/FindingNemo.png'
+import lionKing from './assets/LionKing.png'
+import mulan from './assets/Mulan.png'
 import './App.css'
 import { HeroSection } from './components/HeroSection'
 import { Body1 } from './components/Body1'
@@ -30,42 +38,42 @@ function App() {
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { alice }
           number={3}
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { bambi }
           number={4}
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { beautyAndBeast }
           number={5}
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { cinderella }
           number={6}
         />
         
         <Body1 
-          image = { reactLogo}
+          image = { fantasia }
           number={7}
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { findingNemo }
           number={8}
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { lionKing}
           number={9}
         />
 
         <Body1 
-          image = { viteLogo }
+          image = { mulan }
           number={10}
         />
       </section>

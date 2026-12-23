@@ -11,9 +11,15 @@ import fantasia from './assets/Fantasia.png'
 import findingNemo from './assets/FindingNemo.png'
 import lionKing from './assets/LionKing.png'
 import mulan from './assets/Mulan.png'
+import netflix0 from './assets/Netflix_0.png'
+import netflix1 from './assets/Netflix_1.png'
+import netflix2 from './assets/Netflix_2.png'
+import netflix3 from './assets/Netflix_3.png'
+
 import './App.css'
 import { HeroSection } from './components/HeroSection'
 import { Body1 } from './components/Body1'
+import { Body2 } from './components/Body2'
 
 
 
@@ -23,6 +29,8 @@ function App() {
     <>
       <HeroSection/>
       <div className="ticks"></div>
+
+
 
       <section>
         <h2>Trending Now</h2>
@@ -75,6 +83,34 @@ function App() {
         <Body1 
           image = { mulan }
           number={10}
+        />
+      </section>
+
+      <h1>Reasons to join!</h1>
+
+      <section>
+        <Body2
+          header="Enjoy on your TV"
+          description="Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more."
+          image= { netflix0 }
+        />
+
+        <Body2
+          header="Download your shows to watch offline"
+          description="Save your favorites easily and always have something to watch."
+          image= { netflix1 }
+        />
+
+        <Body2
+          header="Watch everywhere"
+          description="Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV."
+          image= { netflix2 }
+        />
+
+        <Body2
+          header="Create profiles for kids"
+          description="Send kids on adventures with their favorite characters in a space made just for them — free with your membership."
+          image= { netflix3 }
         />
       </section>
 

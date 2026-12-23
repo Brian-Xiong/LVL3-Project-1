@@ -1,4 +1,4 @@
-
+import '../App.css'
 
 
 type Body1type = {
@@ -8,7 +8,7 @@ type Body1type = {
 
 export const Body1 = (props: Body1type) => {
     return (
-        <div>
+        <div className="body1-section">
             <img src={ props.image } />
             <h1>{props.number}</h1>
         </div>

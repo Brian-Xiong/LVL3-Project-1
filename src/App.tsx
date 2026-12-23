@@ -1,8 +1,13 @@
 
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
+import dalmations from './assets/101_Dalmations.png'
+import aladdin from './assets/Aladdin.png'
 import './App.css'
 import { HeroSection } from './components/HeroSection'
+import { Body1 } from './components/Body1'
+
+
 
 function App() {
 
@@ -10,6 +15,60 @@ function App() {
     <>
       <HeroSection/>
       <div className="ticks"></div>
+
+      <section>
+        <h2>Trending Now</h2>
+
+        <Body1 
+          image = { dalmations }
+          number={1}
+        />
+        
+        <Body1 
+          image = { aladdin }
+          number={2}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={3}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={4}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={5}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={6}
+        />
+        
+        <Body1 
+          image = { reactLogo}
+          number={7}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={8}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={9}
+        />
+
+        <Body1 
+          image = { viteLogo }
+          number={10}
+        />
+      </section>
 
       <section id="next-steps">
         <div id="docs">

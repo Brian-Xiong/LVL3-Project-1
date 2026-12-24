@@ -28,8 +28,8 @@ function App() {
       <HeroSection/>
       <div className="ticks"></div>
 
-      <section>
-        <h2>Trending Now</h2>
+      <h2>Trending Now</h2>
+      <section className='body1-container'>
 
         <Body1 
           image = { dalmations }
